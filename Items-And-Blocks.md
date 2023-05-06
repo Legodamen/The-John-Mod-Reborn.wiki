@@ -38,6 +38,7 @@ Crafted from the Bloody Tear, a powerful potion that gives Strength II for 1:20,
 
 * The Perennial Blade's texture was inspired by the Star Wrath in Terraria
 ![](https://cdn.discordapp.com/attachments/780323313922736148/1101713998627475466/2023-01-28_11.56.36.png)
+Recipe is scheduled to change!
 
 ### Veil O' John's (WIP)
 ![](https://cdn.discordapp.com/attachments/780323313922736148/1101714649763811328/image.png)
