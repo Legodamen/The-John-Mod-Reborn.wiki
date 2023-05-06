@@ -1,7 +1,7 @@
-### About The John Mod Reborn And Credits
+## About The John Mod Reborn And Credits
 
 ![](https://cdn.discordapp.com/attachments/780323313922736148/1101649599124475974/The_John_Mod_Reborn_Teaser.png)
-### The John Mod Reborn is a horror mod inspired from the 2011 Minecraft Mod, The John Mod, and the 2012 remake, along with the 2020 remaster of the mod. The mod aims to recreate a modern look of the John, featuring new items, textures, and new creatures to discover, while keeping the same creepy vibe from the original mod, and more.
+The John Mod Reborn is a horror mod inspired from the 2011 Minecraft Mod, The John Mod, and the 2012 remake, along with the 2020 remaster of the mod. The mod aims to recreate a modern look of the John, featuring new items, textures, and new creatures to discover, while keeping the same creepy vibe from the original mod, and more.
 
 ## Makin' the mod:
 
