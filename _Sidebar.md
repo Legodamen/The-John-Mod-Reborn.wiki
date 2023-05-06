@@ -6,4 +6,4 @@
 * [The Baby Johns](https://github.com/Legodamen/The-John-Mod-Reborn/wiki/The-Baby-John#baby-johns)
 * [The Mega John](https://github.com/Legodamen/The-John-Mod-Reborn/wiki/The-Mega-John#mega-john)
 * [The Moon](https://github.com/Legodamen/The-John-Mod-Reborn/wiki/The-Moons-Effects) 
-* Items & Blocks
+* [Items](https://github.com/Legodamen/The-John-Mod-Reborn/wiki/Items-And-Blocks#items) & [Blocks](https://github.com/Legodamen/The-John-Mod-Reborn/wiki/Items-And-Blocks#blocks)
