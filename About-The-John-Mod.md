@@ -1,0 +1,1 @@
+### The John Mod Reborn is a horror mod inspired from the 2011 Minecraft Mod, The John Mod, and the 2012 remake, along with the 2020 remaster of the mod. The mod aims to recreate a modern look of the John, featuring new items, textures, and new creatures to discover, while keeping the same creepy vibe from the original mod, and more.
