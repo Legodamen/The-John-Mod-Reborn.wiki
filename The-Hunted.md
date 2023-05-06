@@ -6,7 +6,7 @@ that you can hear. I have no idea why it is here. However, it doesn't
 appear until the Waxing Gibbous, which is just prior to the full moon. All creatures chase it away, but nothing ever pays it any attention. It appears to be nonexistent. it's made to roam till the next day, until [The Mega John](https://github.com/Legodamen/The-John-Mod-Reborn/wiki/The-Mega-John#mega-john) emerges as the full moon rises. 
 
 
-**Other Notes**
+### Other Notes
 * Does not drop anything in death.
 * He will appear during the waxing gibbous at night (The waxing gibbous is the moon before the full moon). 
 * You can hear him spawn from 112 blocks away with a faint cry for help
