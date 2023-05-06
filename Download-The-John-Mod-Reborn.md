@@ -13,3 +13,11 @@
 Here's resource packs to restore the original textures for all John's!
 [Curse Forge Download Here](https://legacy.curseforge.com/minecraft/texture-packs/the-john-mod-reborn-original-john-textures)
 
+## PLEASE DO NOT REPOST THE MOD!
+Well it won't stop people from doing it...
+
+But the only official place to find the mod is on:
+Curse Forge, Planet Minecraft, And Modrinth
+
+Be careful where you go, don't trust sites like **_9Minecraft_**.
+
