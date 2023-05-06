@@ -4,6 +4,7 @@
 * [Download](https://github.com/Legodamen/The-John-Mod-Reborn/wiki/Download-The-John-Mod-Reborn#download-the-mod)
 * [The John](https://github.com/Legodamen/The-John-Mod-Reborn/wiki/The-John#the-john)
 * [The Baby Johns](https://github.com/Legodamen/The-John-Mod-Reborn/wiki/The-Baby-John#baby-johns)
+* [The Hunted](https://github.com/Legodamen/The-John-Mod-Reborn/wiki/The-Hunted#the-hunted)
 * [The Mega John](https://github.com/Legodamen/The-John-Mod-Reborn/wiki/The-Mega-John#mega-john)
 * [The Moon](https://github.com/Legodamen/The-John-Mod-Reborn/wiki/The-Moons-Effects) 
 * [Items](https://github.com/Legodamen/The-John-Mod-Reborn/wiki/Items-And-Blocks#items) & [Blocks](https://github.com/Legodamen/The-John-Mod-Reborn/wiki/Items-And-Blocks#blocks)
