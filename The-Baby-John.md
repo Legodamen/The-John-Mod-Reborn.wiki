@@ -6,7 +6,7 @@
 
 These infant variants are the young versions of the previous variants. They have not yet developed any special "skills," as it were. But they can still be dangerous, especially in groups. They emerge in groups of up to 15, and are remarkably fast, much faster than most adult versions. However they are also much weaker. Contrary to most biological fauna, these infants have a low pitched voice that gets higher the older they get, their screams cannot be heard from far. Regardless, they are still hostile despite their infancy. Do not approach. 
 
-**Other Notes**
+### Other Notes
 * Does not spawning caves only underground
 * Will attack villagers
 * Has a new version called the feral which runs faster and can fit into 1 block holes.
