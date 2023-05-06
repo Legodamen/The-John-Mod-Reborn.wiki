@@ -2,7 +2,7 @@
 ## Mega John
 ![](https://cdn.discordapp.com/attachments/780323313922736148/1101700817683226674/7_TableOfJohnsGUI_for_Curse_Forge_Weeping.png)
 
-When the moon is full, the Hunted changes. A bolt of energy strikes him. Similar to a lighting bolt. This transforming him, into a Mega John. It's height dwarfs the trees in the forest. It is 15 meters tall, has a 200-meter range of vision, and can be heard shrieking from a distance of more than 500 meters. If you see it, run away, hide, and wait. It'll be gone for the next three lunar cycles.. Because it is the most terrifying thing I have ever seen.. 
+When the moon is full, [The Hunted](https://github.com/Legodamen/The-John-Mod-Reborn/wiki/The-Hunted#the-hunted) changes. A bolt of energy strikes him. Similar to a lighting bolt. This transforming him, into a Mega John. It's height dwarfs the trees in the forest. It is 15 meters tall, has a 200-meter range of vision, and can be heard shrieking from a distance of more than 500 meters. If you see it, run away, hide, and wait. It'll be gone for the next three lunar cycles.. Because it is the most terrifying thing I have ever seen.. 
 
 **Other Notes**
 * You'll hear it from more 500 blocks with a very loud screech. After 3 days, it will despawn by a exposition of it's body parts (right now it's just bone). 
