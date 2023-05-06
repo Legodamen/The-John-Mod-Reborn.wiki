@@ -37,7 +37,7 @@ Crafted from the Bloody Tear, a powerful potion that gives Strength II for 1:20,
 * Does even more bonus damage to all Johns! 9-12 attack damage to any john, and 44 attack damage to a Mega John, allowing you to kill it in just 9 hits. And again, it multiplies with sharpness!
 
 * The Perennial Blade's texture was inspired by the Star Wrath in Terraria
-![](https://cdn.discordapp.com/attachments/780323313922736148/1101713998627475466/2023-01-28_11.56.36.png)
+![](https://cdn.discordapp.com/attachments/780323313922736148/1104239504191143956/John_Shots4.png)
 Recipe is scheduled to change!
 
 ### Veil O' John's (WIP)
