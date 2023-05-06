@@ -20,3 +20,5 @@ These infant variants are the young versions of the previous variants. They have
 ## Video of the swarm feature
 https://www.youtube.com/watch?v=18MbdbHv0bc
 A video of the swarm feature when it was in development. Notice how the john ran away from the golem just to lead it to other johns. So they can group attack. at the end if there is one baby John left, it will try to flee the scene.
+
+## [Miss the old Textures?](https://github.com/Legodamen/The-John-Mod-Reborn/wiki/Download-The-John-Mod-Reborn#miss-the-old-textures)
