@@ -1,0 +1,3 @@
+![](https://cdn.discordapp.com/attachments/780323313922736148/1101705260520722704/Moon.png)
+
+On the full moon [The Johns](https://github.com/Legodamen/The-John-Mod-Reborn/wiki/The-John#the-john) and [The Baby Johns](https://github.com/Legodamen/The-John-Mod-Reborn/wiki/The-Baby-John#baby-johns) have a 50 percent chance to spawn with a strength or speed buff. However, because the first night is always a full moon. For overall player experience reasons, this will happen on the second full moon, 7 days after the first night. However, [The Hunted](https://github.com/Legodamen/The-John-Mod-Reborn/wiki/The-Hunted#the-hunted) and [The Mega John](https://github.com/Legodamen/The-John-Mod-Reborn/wiki/The-Mega-John#mega-john) is both effected by Moon as well.
