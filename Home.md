@@ -15,7 +15,7 @@ And I used MCreator to make the mod. And before anyone freaks out I am not a pro
 I have amazing help from my discord members and friends and they all helped me make this mod.
 ![](https://cdn.discordapp.com/attachments/780323313922736148/1101744715189190697/image.png)
 
-## Credit
+## Credits:
 Of course, this wouldn't be possible without the original mod from beta 1.8 by Kurtss - [Minecraft Forum Page](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1277648-1-8-1-john-v1-2)
 
 The SCMowns 2012 recreation. Who also gave me permission to post the mod - [Planet Minecraft Page](https://legacy.curseforge.com/linkout?remoteUrl=https%253a%252f%252fwww.planetminecraft.com%252fmod%252f125-john-v10-reborned---working-on-version-2%252f) - 
