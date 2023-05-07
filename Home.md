@@ -16,18 +16,14 @@ I have amazing help from my discord members and friends and they all helped me m
 ![](https://cdn.discordapp.com/attachments/780323313922736148/1101744715189190697/image.png)
 
 ## Credit
-Of course, this wouldn't be possible without the original mod from beta 1.8 by Kurtss
-[Minecraft Forum Page](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1277648-1-8-1-john-v1-2)
+Of course, this wouldn't be possible without the original mod from beta 1.8 by Kurtss - [Minecraft Forum Page](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1277648-1-8-1-john-v1-2)
 
-The SCMowns 2012 recreation. Who also gave me permission to post the mod. 
-[Planet Minecraft page](https://legacy.curseforge.com/linkout?remoteUrl=https%253a%252f%252fwww.planetminecraft.com%252fmod%252f125-john-v10-reborned---working-on-version-2%252f)
+The SCMowns 2012 recreation. Who also gave me permission to post the mod - [Planet Minecraft page](https://legacy.curseforge.com/linkout?remoteUrl=https%253a%252f%252fwww.planetminecraft.com%252fmod%252f125-john-v10-reborned---working-on-version-2%252f)
 [Minecraft Forum Page](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1283649-1-6-4-smp-john-v3-2-revived-mega-giant-john-baby)
 
-And the John Mod Resurrected By Notvirgen
-[Curse forge page](https://www.curseforge.com/minecraft/mc-mods/john-mod-resurrected)
+And the John Mod Resurrected By Notvirgen - [Curse forge page](https://www.curseforge.com/minecraft/mc-mods/john-mod-resurrected)
 
-Textures also got influence from the 2022 The Return of John texture pack by Pixperfect
-[Planet Minecraft Link](https://legacy.curseforge.com/linkout?remoteUrl=https%253a%252f%252fwww.planetminecraft.com%252ftexture-pack%252fthe-return-of-john-1-19-warden-replacement-pixperfect%252f)
+Textures also got influence from the 2022 The Return of John texture pack by Pixperfect - [Planet Minecraft Link](https://legacy.curseforge.com/linkout?remoteUrl=https%253a%252f%252fwww.planetminecraft.com%252ftexture-pack%252fthe-return-of-john-1-19-warden-replacement-pixperfect%252f)
 
  
 
@@ -35,10 +31,16 @@ Software
 Models Made with [Blockbench](https://legacy.curseforge.com/linkout?remoteUrl=https%253a%252f%252fwww.blockbench.net%252f)
 And "Coding" made with [MCreator](https://legacy.curseforge.com/linkout?remoteUrl=https%253a%252f%252fmcreator.net%252f)
 
- 
-Special thanks to Legodamen (Head Development), BlueBowTie (for helping with the writing), FinchyMcFinch, CollinTheBard, Whiteboard, Nibroc, SenatorSeatBelt, Damen's Music (For commissioning the music)
-
-And of course to Notvirgen, SCMowns, and Kurtss!
+Special thanks to:
+* Legodamen (Head Development)
+* BlueBowTie (for helping with the writing)
+* FinchyMcFinch
+* CollinTheBard
+* Whiteboard
+* Nibroc
+* SenatorSeatBelt
+* Damen's Music (For commissioning the music)
+* And of course to Notvirgen, SCMowns, and Kurtss!
 
  
 
