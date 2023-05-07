@@ -18,7 +18,7 @@ I have amazing help from my discord members and friends and they all helped me m
 ## Credit
 Of course, this wouldn't be possible without the original mod from beta 1.8 by Kurtss - [Minecraft Forum Page](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1277648-1-8-1-john-v1-2)
 
-The SCMowns 2012 recreation. Who also gave me permission to post the mod - [Planet Minecraft page](https://legacy.curseforge.com/linkout?remoteUrl=https%253a%252f%252fwww.planetminecraft.com%252fmod%252f125-john-v10-reborned---working-on-version-2%252f)
+The SCMowns 2012 recreation. Who also gave me permission to post the mod - [Planet Minecraft Page](https://legacy.curseforge.com/linkout?remoteUrl=https%253a%252f%252fwww.planetminecraft.com%252fmod%252f125-john-v10-reborned---working-on-version-2%252f) - 
 [Minecraft Forum Page](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1283649-1-6-4-smp-john-v3-2-revived-mega-giant-john-baby)
 
 And the John Mod Resurrected By Notvirgen - [Curse forge page](https://www.curseforge.com/minecraft/mc-mods/john-mod-resurrected)
