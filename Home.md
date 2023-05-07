@@ -27,11 +27,11 @@ Textures also got influence from the 2022 The Return of John texture pack by Pix
 
  
 
-Software
-Models Made with [Blockbench](https://legacy.curseforge.com/linkout?remoteUrl=https%253a%252f%252fwww.blockbench.net%252f)
-And "Coding" made with [MCreator](https://legacy.curseforge.com/linkout?remoteUrl=https%253a%252f%252fmcreator.net%252f)
+### Software
+* Models Made with [Blockbench](https://legacy.curseforge.com/linkout?remoteUrl=https%253a%252f%252fwww.blockbench.net%252f)
+* And "Coding" made with [MCreator](https://legacy.curseforge.com/linkout?remoteUrl=https%253a%252f%252fmcreator.net%252f)
 
-Special thanks to:
+### Special thanks to:
 * Legodamen (Head Development)
 * BlueBowTie (for helping with the writing)
 * FinchyMcFinch
