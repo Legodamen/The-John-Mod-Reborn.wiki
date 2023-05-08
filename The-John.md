@@ -11,7 +11,7 @@ A rare creature, colloquially known as "John." Its origins are completely unknow
 * When hurt, they will slow down for 3 seconds.
 * Spawning groups of groups of 1 to 2
 * Immune to fire fall damage
-* have a 10% chance to drop a Immortality Gem
+* have a 20% chance to drop a Immortality Gem
 
 ## John Sub Type 1: Sprinting John
 ![](https://cdn.discordapp.com/attachments/780323313922736148/1101666162309349386/2_TableOfJohnsGUI_for_Curse_Forge_Sprint.png)
