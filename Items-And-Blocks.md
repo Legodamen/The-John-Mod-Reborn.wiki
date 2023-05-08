@@ -2,7 +2,7 @@
 ![](https://cdn.discordapp.com/attachments/780323313922736148/1104239514152599562/John_Shots5.png)
 
 * Immortality Gem (The Classic)
-Has a 2% chance to drop from John's (Normal John's)
+Has a 20% chance to drop from John's (Normal John's)
 Used mainly in crafting
 * Freed Spirt
 Right click to release the spirit. Will reward you with XP
