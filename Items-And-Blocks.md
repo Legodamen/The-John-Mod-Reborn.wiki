@@ -15,7 +15,8 @@ Will drop sometimes from baby John's
 
 ### Immortal Elixir
 ![](https://cdn.discordapp.com/attachments/780323313922736148/1105795502584381450/Immortal_Potion.png)
-Crafted from the Bloody Tear, a powerful potion that gives Strength II for 1:20, Speed 1:20, Resistance II 1:20, but with side effects of Poison II and Nausea II for a short while.
+
+Crafted from the Bloody Tear and a Awkward Potion, it's a powerful potion that gives Strength II for 1:20, Speed 1:20, Resistance II 1:20, but with side effects of Poison II and Nausea II for a short while.
 
 ### Immortality Sword
 ![](https://cdn.discordapp.com/attachments/780323313922736148/1101715117198033016/image.png)
