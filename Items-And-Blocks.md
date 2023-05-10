@@ -1,5 +1,6 @@
 # Items
-![](https://cdn.discordapp.com/attachments/780323313922736148/1104239514152599562/John_Shots5.png)
+![](https://cdn.discordapp.com/attachments/780323313922736148/1105774753458946108/Seperator_items_an_blocks.png)
+![](https://cdn.discordapp.com/attachments/780323313922736148/1105774767530840115/Items_3D_Remade.png)
 
 * Immortality Gem (The Classic)
 Has a 20% chance to drop from John's (Normal John's)
@@ -13,7 +14,7 @@ Will drop sometimes from baby John's
 1% drop rate from the Mega John
 
 ### Immortal Elixir
-![](https://cdn.discordapp.com/attachments/780323313922736148/1104269579154370560/2023-01-28_12.02.31.png)
+![](https://cdn.discordapp.com/attachments/780323313922736148/1105795502584381450/Immortal_Potion.png)
 Crafted from the Bloody Tear, a powerful potion that gives Strength II for 1:20, Speed 1:20, Resistance II 1:20, but with side effects of Poison II and Nausea II for a short while.
 
 ### Immortality Sword
@@ -37,7 +38,7 @@ Crafted from the Bloody Tear, a powerful potion that gives Strength II for 1:20,
 * Does even more bonus damage to all Johns! 9-12 attack damage to any john, and 44 attack damage to a Mega John, allowing you to kill it in just 9 hits. And again, it multiplies with sharpness!
 
 * The Perennial Blade's texture was inspired by the Star Wrath in Terraria
-![](https://cdn.discordapp.com/attachments/780323313922736148/1104239504191143956/John_Shots4.png)
+![](https://cdn.discordapp.com/attachments/780323313922736148/1105795515427340328/New_Blades_and_swords.png)
 Recipe is scheduled to change!
 
 ### Veil O' John's (WIP)
