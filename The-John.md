@@ -1,4 +1,4 @@
-![](https://cdn.discordapp.com/attachments/780323313922736148/1104239398255599727/John_Shots1.png)
+![](https://cdn.discordapp.com/attachments/780323313922736148/1108578929528279150/All_John_Promo.png)
 
 # The John
 ![](https://cdn.discordapp.com/attachments/780323313922736148/1101663833220710521/1_TableOfJohnsGUI_for_Curse_Forge_John.png)
@@ -32,3 +32,5 @@ Similarly to the aforementioned Hugging John, some theorize this variant is made
 * When first spawned it is completely still. He will not move when players are not near. He will run towards you but will freeze when looked at. And the crosshair has to be directly over him for him not too move. He moves quick and hits hard doing 3 hearts of damage. It also can only see you from half the distance of a normal john, that being 25 blocks.
 
 ## [Miss the old Textures?](https://github.com/Legodamen/The-John-Mod-Reborn/wiki/Download-The-John-Mod-Reborn#miss-the-old-textures)
+
+![](https://cdn.discordapp.com/attachments/780323313922736148/1104239398255599727/John_Shots1.png)
