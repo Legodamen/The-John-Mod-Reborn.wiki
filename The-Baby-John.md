@@ -1,4 +1,4 @@
-![](https://cdn.discordapp.com/attachments/780323313922736148/1104239439422701568/John_Shots2.png)
+![](https://cdn.discordapp.com/attachments/780323313922736148/1108578939024179330/Baby_John_Promo.png)
 
 ***
 # Baby Johns
@@ -22,3 +22,5 @@ https://www.youtube.com/watch?v=18MbdbHv0bc
 A video of the swarm feature when it was in development. Notice how the john ran away from the golem just to lead it to other johns. So they can group attack. at the end if there is one baby John left, it will try to flee the scene.
 
 ## [Miss the old Textures?](https://github.com/Legodamen/The-John-Mod-Reborn/wiki/Download-The-John-Mod-Reborn#miss-the-old-textures)
+
+![](https://cdn.discordapp.com/attachments/780323313922736148/1104239439422701568/John_Shots2.png)
