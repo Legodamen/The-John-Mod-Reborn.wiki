@@ -1,4 +1,4 @@
-![](https://cdn.discordapp.com/attachments/780323313922736148/1108578939024179330/Baby_John_Promo.png)
+![](https://cdn.discordapp.com/attachments/780323313922736148/1108589329024045066/Baby_John_Promo_2K.png)
 
 ***
 # Baby Johns
