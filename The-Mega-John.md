@@ -1,4 +1,4 @@
-![](https://cdn.discordapp.com/attachments/780323313922736148/1104239465100230756/John_Shots3.png)
+![](https://cdn.discordapp.com/attachments/780323313922736148/1108578944912990248/Mega_John_Promo.png)
 ## Mega John
 ![](https://cdn.discordapp.com/attachments/780323313922736148/1101700817683226674/7_TableOfJohnsGUI_for_Curse_Forge_Weeping.png)
 
@@ -14,3 +14,5 @@ When the moon is full, [The Hunted](https://github.com/Legodamen/The-John-Mod-Re
 `So this is why he spawns only on the full moon and despawns 3 days later. Because no one would like a giant, 200 health beast constantly spawning every night, forcing you to kill it or just deal with it. But I was able to keep the massive 500 block screech in the mod.`
 
 ## [Miss the old textures?](https://github.com/Legodamen/The-John-Mod-Reborn/wiki/Download-The-John-Mod-Reborn#miss-the-old-textures)
+
+![](https://cdn.discordapp.com/attachments/780323313922736148/1104239465100230756/John_Shots3.png)
