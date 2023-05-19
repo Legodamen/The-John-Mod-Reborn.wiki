@@ -1,4 +1,4 @@
-![](https://cdn.discordapp.com/attachments/780323313922736148/1101686492973252638/6_TableOfJohnsGUI_for_Curse_Forge_Weeping.png)
+![](https://cdn.discordapp.com/attachments/780323313922736148/1108964417657380934/The_Hunted_Promo.png)
 
 ## The Hunted
 You can hear it when it first appears. There is a distant cry
@@ -12,3 +12,5 @@ appear until the Waxing Gibbous, which is just prior to the full moon. All creat
 * You can hear him spawn from 112 blocks away with a faint cry for help
 * They will continue to wander around the world until the next night. Where if in contact with direct moonlight from a full moon, they will transform into a Mega John. You will hear the transformation from over 500 blocks away. However if he is not in direct contact with the moonlight he will not transform. And after 6 days he will despawn. This means he will stay around for a while if he does not transform into a john. During the mean time When near hostile mobs he will cry and run away. 
 * And much more is planned for this guy.
+
+![](https://cdn.discordapp.com/attachments/780323313922736148/1101686492973252638/6_TableOfJohnsGUI_for_Curse_Forge_Weeping.png)
