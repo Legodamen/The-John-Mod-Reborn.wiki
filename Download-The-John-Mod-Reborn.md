@@ -10,6 +10,9 @@
 
 ***
 
+## Change logs
+Too see the full list of change logs [click here](https://github.com/Legodamen/The-John-Mod-Reborn/wiki/Changelogs)
+
 ## Miss The Old Textures?
 Here's resource packs to restore the original textures for all John's!
 [Curse Forge Download Here](https://legacy.curseforge.com/minecraft/texture-packs/the-john-mod-reborn-original-john-textures)
