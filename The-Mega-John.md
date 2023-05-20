@@ -8,6 +8,7 @@ When the moon is full, [The Hunted](https://github.com/Legodamen/The-John-Mod-Re
 * You'll hear it from more 500 blocks with a very loud screech. After 3 days, it will despawn by a exposition of it's body parts (right now it's just bone). 
 * It can drop: diamonds. A 3% chance to drop the Immortality Sword. Will always drop a Bloody Tear and a 1% chance to drop The John Music Disc
 * Will track the player down over 200 blocks The Mega John is immune to explosions, fall damage, and fire damage
+* The Mega John can destroy leaves on trees by walking though them. 
 
  
 `Fun fact, the reason why the Mega John has a unique spawning condition is because of its "loud 500 block scream ability" that I still wanted to keep in. The problem is when you get far away enough, like roughly 100 blocks, he will just despawn. So for the only way for that to work, I would have to make it so he doesn't despawn naturally, like all the rest of the mobs in the game.`
