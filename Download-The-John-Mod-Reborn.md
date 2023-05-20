@@ -6,6 +6,7 @@
 
 [Curse Forge](https://legacy.curseforge.com/minecraft/mc-mods/the-john-mod-reborn)
 
+(Please Note) Major releases will only be for the newest version of Minecraft. So RN at the time of making this, it will be for 1.19.2, or 1.19.4.
 
 ***
 
