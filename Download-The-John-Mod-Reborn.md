@@ -10,7 +10,7 @@
 
 ***
 
-## Change logs
+## Changelogs
 Too see the full list of change logs [click here](https://github.com/Legodamen/The-John-Mod-Reborn/wiki/Changelogs)
 
 ## Miss The Old Textures?
