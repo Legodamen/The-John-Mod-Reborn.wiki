@@ -50,3 +50,12 @@ Added features from 1.0.1, and 1.0.2 of the John Mod for 1.19.4
 
 ## (Minor update) John Mod Reborn 1.0.4.19.4.1 MC1.19.4
 * Fixed Johns Collision with players. They now properly attack you instead of nudging you like a idiot.
+
+## (Minor update) John Mod Reborn 1.0.4 MC1.19.4
+* 1.19.4 compatible
+
+If any bugs are found, please report on our [GitHub Issue Page](https://github.com/Legodamen/The-John-Mod-Reborn/issues)
+
+Full list of change logs can be found on the [GitHub wiki](https://github.com/Legodamen/The-John-Mod-Reborn/wiki/Changelogs)
+
+That being said, if you have any questions, please go to the [GitHub wiki](https://github.com/Legodamen/The-John-Mod-Reborn/wiki)
