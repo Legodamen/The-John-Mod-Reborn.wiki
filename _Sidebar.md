@@ -8,3 +8,7 @@
 * [The Mega John](https://github.com/Legodamen/The-John-Mod-Reborn/wiki/The-Mega-John#mega-john)
 * [The Moon](https://github.com/Legodamen/The-John-Mod-Reborn/wiki/The-Moons-Effects) 
 * [Items](https://github.com/Legodamen/The-John-Mod-Reborn/wiki/Items-And-Blocks#items) & [Blocks](https://github.com/Legodamen/The-John-Mod-Reborn/wiki/Items-And-Blocks#blocks)
+
+# Consider Joining Our Discord!
+[![](https://cdn.discordapp.com/attachments/780323313922736148/1119147555578707988/Invite_Link_Custom1.gif)
+](https://discord.gg/twwMj3UrPc)
