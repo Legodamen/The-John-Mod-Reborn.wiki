@@ -6,7 +6,7 @@
 A rare creature, colloquially known as "John." Its origins are completely unknown. As far as what we do know, well, very few have ever lived to tell the tale. Its skin is extremely thin and almost completely white. With two mouths, one on its torso and the other on its head, the humanoid creature is known for ripping its victims apart and consuming their husks simultaneously. Its face bears a striking resemblance to that of a crying man, its mouth wide open, constantly emitting a piercing cry, all with a constant stream of bloody tears coming from its soulless eyes. It preys on fear and will often toy with its victims before it strikes. They are fast, strong, efficient, and brutal. Do not approach. 
 
 **Other notes** 
-* Can spawn in caves
+* Can spawn at night and in caves
 * Will attack villagers
 * When hurt, they will slow down for 3 seconds.
 * Spawning groups of groups of 1 to 2
