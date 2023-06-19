@@ -47,3 +47,11 @@ Textures also got influence from the 2022 The Return of John texture pack by Pix
 If you are wondering, the Shaders I use in any screenshots, it is[ Complementary Shaders v4.2.2](https://www.curseforge.com/minecraft/customization/complementary-shaders)
 
 
+# Mod Review
+[![](https://cdn.discordapp.com/attachments/780323313922736148/1120198400101597255/image.png)
+](https://www.youtube.com/watch?v=VKfWdKjhKt0&t=7s)
+
+[![](https://cdn.discordapp.com/attachments/780323313922736148/1120207260786884628/image.png)
+](https://www.youtube.com/watch?v=XzAi2eDrgkw&t=52s)
+
+
