@@ -17,3 +17,7 @@
 [![](https://cdn.discordapp.com/attachments/780323313922736148/1120198400101597255/image.png)
 ](https://www.youtube.com/watch?v=VKfWdKjhKt0&t=7s)
 [Click here for more videos!](https://github.com/Legodamen/The-John-Mod-Reborn/wiki/Download-The-John-Mod-Reborn#download-the-mod)
+
+# Official Music
+[![](https://cdn.discordapp.com/attachments/780323313922736148/1120200362989735986/image.png)
+](https://www.youtube.com/watch?v=2JxL0uihGqA)
