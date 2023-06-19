@@ -27,4 +27,7 @@ A video of the swarm feature when it was in development. Notice how the john ran
 The Baby John has a spawn weight of 9 (Zombies has weight of 100, and Enderman has a weight of 10)
 When the Baby John spawns he has a 24% chance to get replaced by a the Feral Baby John. And a 16% chance to get replaced by a upside down Version of the Feral Baby John.
 
+[![](![image](https://github.com/Legodamen/The-John-Mod-Reborn/assets/69095414/1b298517-ee01-4ccb-8c0b-b2d49cb735e9))
+](https://youtu.be/18MbdbHv0bc)
+
 ![](https://cdn.discordapp.com/attachments/780323313922736148/1104239439422701568/John_Shots2.png)
