@@ -18,7 +18,8 @@ These infant variants are the young versions of the previous variants. They have
 * Immune to fire fall damage
 
 ## Video of the swarm feature
-https://www.youtube.com/watch?v=18MbdbHv0bc
+[![](https://cdn.discordapp.com/attachments/780323313922736148/1120207325593075743/image.png)
+](https://youtu.be/18MbdbHv0bc)
 A video of the swarm feature when it was in development. Notice how the john ran away from the golem just to lead it to other johns. So they can group attack. at the end if there is one baby John left, it will try to flee the scene.
 
 ## [Miss the old Textures?](https://github.com/Legodamen/The-John-Mod-Reborn/wiki/Download-The-John-Mod-Reborn#miss-the-old-textures)
@@ -27,8 +28,5 @@ A video of the swarm feature when it was in development. Notice how the john ran
 The Baby John has a spawn weight of 9 (Zombies has weight of 100, and Enderman has a weight of 10)
 When the Baby John spawns he has a 24% chance to get replaced by a the Feral Baby John. And a 16% chance to get replaced by a upside down Version of the Feral Baby John.
 
-# Mod Review
-[![](https://cdn.discordapp.com/attachments/780323313922736148/1120207325593075743/image.png)
-](https://youtu.be/18MbdbHv0bc)
 
 ![](https://cdn.discordapp.com/attachments/780323313922736148/1104239439422701568/John_Shots2.png)
