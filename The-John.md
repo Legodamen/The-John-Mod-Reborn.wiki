@@ -37,4 +37,7 @@ Similarly to the aforementioned Hugging John, some theorize this variant is made
 The John has a spawn weight of 6 (Zombies has weight of 100, and Enderman has a weight of 10)
 When the John spawns it has a 24% chance to get replaced by a the Hugging or Sprinting John. And a 16% chance to get replaced by a Weeping John.
 
+[![](https://cdn.discordapp.com/attachments/780323313922736148/1120207348624015380/image.png)
+](https://youtu.be/XySw4GXV5iY)
+
 ![](https://cdn.discordapp.com/attachments/780323313922736148/1104239398255599727/John_Shots1.png)
