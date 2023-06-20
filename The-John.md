@@ -10,7 +10,7 @@ A rare creature, colloquially known as "John." Its origins are completely unknow
 * Will attack villagers
 * When hurt, they will slow down for 3 seconds.
 * Spawning groups of groups of 1 to 2
-* Immune to fire fall damage
+* Immune to fire & fall damage
 * have a 20% chance to drop a Immortality Gem
 
 ## John Sub Type 1: Sprinting John
