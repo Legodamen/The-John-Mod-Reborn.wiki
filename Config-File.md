@@ -45,3 +45,4 @@ The full moon has effects on the Johns. More seen [here](https://github.com/Lego
 ***
 
 You should not need to restart you game or your world when applying the Config changes. 
+And the config update is only for 1.19.2 and 1.19.4
