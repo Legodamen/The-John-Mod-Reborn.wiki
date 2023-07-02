@@ -42,4 +42,6 @@ Also if you want to enable the "traditional_mega_john_spawn", the "mega_john_and
 The full moon has effects on the Johns. More seen [here](https://github.com/Legodamen/The-John-Mod-Reborn/wiki/The-Moons-Effects). If you would like to disable that. Just make that false.
 
 
+***
+
 You should not need to restart you game or your world when applying the Config changes. 
