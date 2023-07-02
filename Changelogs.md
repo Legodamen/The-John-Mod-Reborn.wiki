@@ -59,3 +59,10 @@ If any bugs are found, please report on our [GitHub Issue Page](https://github.
 Full list of change logs can be found on the [GitHub wiki](https://github.com/Legodamen/The-John-Mod-Reborn/wiki/Changelogs)
 
 That being said, if you have any questions, please go to the [GitHub wiki](https://github.com/Legodamen/The-John-Mod-Reborn/wiki)
+
+## (Minor update) John Mod Reborn 1.0.5 MC1.19.2 & John Mod Reborn 1.0.5 MC1.19.4
+We added a config to the mod to tweak the spawning in the ".minecraft\config" folder called "john_reborn_spawning.json"
+
+Suggest you take a look at the [Config Wiki](https://github.com/Legodamen/The-John-Mod-Reborn/wiki/Config-File) on Github before modifying anything.
+
+You should not need to restart you game or your world when applying the Config changes. And the config update is only for 1.19.2 and 1.19.4
