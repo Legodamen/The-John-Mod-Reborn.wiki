@@ -21,6 +21,9 @@
 [![](https://cdn.discordapp.com/attachments/780323313922736148/1120207260786884628/image.png)
 ](https://www.youtube.com/watch?v=XzAi2eDrgkw&t=52s)
 
+[![](https://github.com/Legodamen/The-John-Mod-Reborn/assets/69095414/9f9d88df-3640-4e63-93db-f912c5531011)](https://www.youtube.com/watch?v=ErDD7w_6U3E&t=41s)
+
+
 # Official Music
 [![](https://cdn.discordapp.com/attachments/780323313922736148/1120200362989735986/image.png)
 ](https://www.youtube.com/watch?v=2JxL0uihGqA)
