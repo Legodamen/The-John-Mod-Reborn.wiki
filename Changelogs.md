@@ -69,4 +69,5 @@ You should not need to restart you game or your world when applying the Config c
 
 ## (Minor update) John Mod Reborn 1.0.4 MC1.20.1
 * Full Release for 1.20.1
+
 Updated from 1.0.4 because the mod does not support the config yet for 1.20.1
