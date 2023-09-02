@@ -66,3 +66,7 @@ We added a config to the mod to tweak the spawning in the ".minecraft\config" fo
 Suggest you take a look at the [Config Wiki](https://github.com/Legodamen/The-John-Mod-Reborn/wiki/Config-File) on Github before modifying anything.
 
 You should not need to restart you game or your world when applying the Config changes. And the config update is only for 1.19.2 and 1.19.4
+
+## (Minor update) John Mod Reborn 1.0.4 MC1.20.1
+* Full Release for 1.20.1
+Updated from 1.0.4 because the mod does not support the config yet for 1.20.1
