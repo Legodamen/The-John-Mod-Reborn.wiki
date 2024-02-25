@@ -1,4 +1,5 @@
-![](https://cdn.discordapp.com/attachments/780323313922736148/1108578929528279150/All_John_Promo.png)
+![image](https://github.com/Legodamen/The-John-Mod-Reborn/assets/69095414/15fca783-c0d2-40d2-a8ab-5d39aa725d82)
+
 
 # The John
 ![](https://cdn.discordapp.com/attachments/780323313922736148/1101663833220710521/1_TableOfJohnsGUI_for_Curse_Forge_John.png)
