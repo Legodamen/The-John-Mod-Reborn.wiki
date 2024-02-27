@@ -1,6 +1,6 @@
 # Items
-![](https://cdn.discordapp.com/attachments/780323313922736148/1105774753458946108/Seperator_items_an_blocks.png)
-![](https://cdn.discordapp.com/attachments/780323313922736148/1105774767530840115/Items_3D_Remade.png)
+![image](https://github.com/Legodamen/The-John-Mod-Reborn/assets/69095414/4da7ee13-0fd2-4591-81a6-f7400ac623d4)
+![image](https://github.com/Legodamen/The-John-Mod-Reborn/assets/69095414/3bdc4ad8-e704-4d75-b965-2960c7149217)
 
 * Immortality Gem (The Classic)
 Has a 20% chance to drop from John's (Normal John's)
@@ -14,12 +14,12 @@ Will drop sometimes from baby John's
 1% drop rate from the Mega John
 
 ### Immortal Elixir
-![](https://cdn.discordapp.com/attachments/780323313922736148/1105795502584381450/Immortal_Potion.png)
+![image](https://github.com/Legodamen/The-John-Mod-Reborn/assets/69095414/073ea712-5d1d-4f08-a157-2daf135bf7c1)
 
 Crafted from the Bloody Tear and a Awkward Potion, it's a powerful potion that gives Strength II for 1:20, Speed 1:20, Resistance II 1:20, but with side effects of Poison II and Nausea II for a short while.
 
 ### Immortality Sword
-![](https://cdn.discordapp.com/attachments/780323313922736148/1101715117198033016/image.png)
+![image](https://github.com/Legodamen/The-John-Mod-Reborn/assets/69095414/6110fea7-eee7-4eb7-b343-2959abf3bd85)
 
 * Enchanted with John's Bane
 * Will set mobs and fire when hit
@@ -29,7 +29,7 @@ Crafted from the Bloody Tear and a Awkward Potion, it's a powerful potion that g
 * Crafted with 2 immortality gems and a stick
 
 ### Perennial Blade
-![](https://cdn.discordapp.com/attachments/780323313922736148/1101715380843581450/image.png)
+![image](https://github.com/Legodamen/The-John-Mod-Reborn/assets/69095414/c380aeaa-ffa2-40ae-ad89-6f8f486507f7)
 
 * Enchanted with John's Bane II
 * Has infinite amount of uses
@@ -39,11 +39,11 @@ Crafted from the Bloody Tear and a Awkward Potion, it's a powerful potion that g
 * Does even more bonus damage to all Johns! 9-12 attack damage to any john, and 44 attack damage to a Mega John, allowing you to kill it in just 9 hits. And again, it multiplies with sharpness!
 * The Perennial Blade's texture was inspired by the Star Wrath in Terraria
 
-![](https://cdn.discordapp.com/attachments/780323313922736148/1105795515427340328/New_Blades_and_swords.png)
+![image](https://github.com/Legodamen/The-John-Mod-Reborn/assets/69095414/fd9ecd37-4b88-4336-8b62-6eaa3c14a36d)
 Recipe is scheduled to change!
 
 ### Veil O' John's (WIP)
-![](https://cdn.discordapp.com/attachments/780323313922736148/1101714649763811328/image.png)
+![image](https://github.com/Legodamen/The-John-Mod-Reborn/assets/69095414/2bc2199d-02ae-46e4-b90b-7e2c761551fa)
 
 * Will give all Johns in the radius of 50 a glowing effect when right clicked
 * Requires a bloody tear, freed spirit, gold bar, book and a ink sac to craft.
@@ -51,6 +51,6 @@ Recipe is scheduled to change!
 # Blocks
 
 ### Table Of John's
-![](https://cdn.discordapp.com/attachments/780323313922736148/1103061729845444618/2023-05-02_15.50.51.png)
+![image](https://github.com/Legodamen/The-John-Mod-Reborn/assets/69095414/a884e50e-fcaf-4595-bdef-c0040d26fb9e)
 
 * Still a work and progress!
