@@ -14,6 +14,7 @@ I had to completely recreate the models using Block Bench.
 And I used MCreator to make the mod. And before anyone freaks out I am not a professional Modder. This is only a side project, then if you want to go, follow a good development team, I suggest look at the Aether Team, cause they are dope. Or the last 3 people who made the Mod, Notvirgen, SCMowns, and of course Kurtss. We would not be here without him :).
 I have amazing help from my discord members and friends and they all helped me make this mod.
 ![image](https://github.com/Legodamen/The-John-Mod-Reborn/assets/69095414/65df77ef-7a83-4bbd-81cb-ffd70bb3fbb0)
+![image](https://github.com/Legodamen/The-John-Mod-Reborn/assets/69095414/123bf881-f3e6-4c03-b1a9-a900d0838ada)
 
 ## Credits:
 Of course, this wouldn't be possible without the original mod from beta 1.8 by Kurtss - [Minecraft Forum Page](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1277648-1-8-1-john-v1-2)
@@ -54,3 +55,5 @@ If you are wondering, the Shaders I use in any screenshots, it is[ Complementary
 ](https://www.youtube.com/watch?v=XzAi2eDrgkw&t=52s)
 
 
+
+![image](https://github.com/Legodamen/The-John-Mod-Reborn/assets/69095414/9eef1f3f-ea40-454d-b79d-d4b1c90e3fdc)
