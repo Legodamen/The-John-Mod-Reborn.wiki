@@ -10,10 +10,10 @@ This mod has been a development since the beginning of the year. Initially it wa
 I loved the mod when I was little, well, I never played the original. I was 10 when I saw the SkyDoesMinecraft Video. And in 2020 I was able to play the remaster when I saw it got updated. At the beginning of the year, I was starting a 1.18 modded survival play through with my friends. And I was kind of sad that the John mod wasn't going to be a part of it. So I decided to take some time to develop a new version of the mod and honestly it came out very good. And very excited to see what the future holds for the John Mod.
 
 I had to completely recreate the models using Block Bench.
-![](https://cdn.discordapp.com/attachments/780323313922736148/1101743296025473074/image.png)
+![image](https://github.com/Legodamen/The-John-Mod-Reborn/assets/69095414/06ca31fe-b756-4286-9608-b5d319451b10)
 And I used MCreator to make the mod. And before anyone freaks out I am not a professional Modder. This is only a side project, then if you want to go, follow a good development team, I suggest look at the Aether Team, cause they are dope. Or the last 3 people who made the Mod, Notvirgen, SCMowns, and of course Kurtss. We would not be here without him :).
 I have amazing help from my discord members and friends and they all helped me make this mod.
-![](https://cdn.discordapp.com/attachments/780323313922736148/1101744715189190697/image.png)
+![image](https://github.com/Legodamen/The-John-Mod-Reborn/assets/69095414/65df77ef-7a83-4bbd-81cb-ffd70bb3fbb0)
 
 ## Credits:
 Of course, this wouldn't be possible without the original mod from beta 1.8 by Kurtss - [Minecraft Forum Page](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1277648-1-8-1-john-v1-2)
@@ -48,10 +48,9 @@ If you are wondering, the Shaders I use in any screenshots, it is[ Complementary
 
 
 # Mod Review
-[![](https://cdn.discordapp.com/attachments/780323313922736148/1120198400101597255/image.png)
+[![](https://github.com/Legodamen/The-John-Mod-Reborn/assets/69095414/2cb20d1c-3052-4407-a58d-b597cec58221)
 ](https://www.youtube.com/watch?v=VKfWdKjhKt0&t=7s)
-
-[![](https://cdn.discordapp.com/attachments/780323313922736148/1120207260786884628/image.png)
+[![](https://github.com/Legodamen/The-John-Mod-Reborn/assets/69095414/9ece65d5-330f-49b8-bc21-e17cd7a6b5f6)
 ](https://www.youtube.com/watch?v=XzAi2eDrgkw&t=52s)
 
 
