@@ -1,8 +1,8 @@
-![](https://cdn.discordapp.com/attachments/780323313922736148/1108589329024045066/Baby_John_Promo_2K.png)
+![image](https://github.com/Legodamen/The-John-Mod-Reborn/assets/69095414/b7ddd737-a334-485c-ac1a-e69feabae68c)
 
 ***
 # Baby Johns
-![](https://cdn.discordapp.com/attachments/780323313922736148/1101669423137435678/5_TableOfJohnsGUI_for_Curse_Forge_Weeping.png)
+![image](https://github.com/Legodamen/The-John-Mod-Reborn/assets/69095414/e7d87a8b-79b2-42d0-b597-4d0390924e66)
 
 These infant variants are the young versions of the previous variants. They have not yet developed any special "skills," as it were. But they can still be dangerous, especially in groups. They emerge in groups of up to 15, and are remarkably fast, much faster than most adult versions. However they are also much weaker. Contrary to most biological fauna, these infants have a low pitched voice that gets higher the older they get, their screams cannot be heard from far. Regardless, they are still hostile despite their infancy. Do not approach. 
 
@@ -18,7 +18,7 @@ These infant variants are the young versions of the previous variants. They have
 * Immune to fire fall damage
 
 ## Video of the swarm feature
-[![](https://cdn.discordapp.com/attachments/780323313922736148/1120207325593075743/image.png)
+[![](https://github.com/Legodamen/The-John-Mod-Reborn/assets/69095414/61904b34-443e-4c82-ab2f-447889b26798)
 ](https://youtu.be/18MbdbHv0bc)
 A video of the swarm feature when it was in development. Notice how the john ran away from the golem just to lead it to other johns. So they can group attack. at the end if there is one baby John left, it will try to flee the scene.
 
@@ -29,4 +29,4 @@ The Baby John has a spawn weight of 9 (Zombies has weight of 100, and Enderman h
 When the Baby John spawns he has a 24% chance to get replaced by a the Feral Baby John. And a 16% chance to get replaced by a upside down Version of the Feral Baby John.
 
 
-![](https://cdn.discordapp.com/attachments/780323313922736148/1104239439422701568/John_Shots2.png)
+![image](https://github.com/Legodamen/The-John-Mod-Reborn/assets/69095414/72d6f84d-3cea-4c54-8ac7-d5103a5fc194)
