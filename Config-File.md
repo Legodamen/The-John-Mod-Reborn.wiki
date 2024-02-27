@@ -1,7 +1,7 @@
 # Config
 We added a file in the ".minecraft\config" folder called "john_reborn_spawning.json"
 
-![](https://cdn.discordapp.com/attachments/780323313922736148/1125136648448004126/image.png)
+![image](https://github.com/Legodamen/The-John-Mod-Reborn/assets/69095414/05097739-2f14-4d1f-94b7-4e5cc997008e)
 (Default settings stated above)
 
 ## Variants
