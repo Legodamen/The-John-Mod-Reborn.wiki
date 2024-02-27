@@ -1,4 +1,4 @@
-![](https://cdn.discordapp.com/attachments/780323313922736148/1104267363899154482/Download_Links_John_Mod.png)
+![image](https://github.com/Legodamen/The-John-Mod-Reborn/assets/69095414/a5812dde-c7a5-4242-a2cc-c6df7087a6a6)
 ## Download The Mod
 [Planet Minecraft](https://www.planetminecraft.com/mod/the-john-mod-reborn/)
 
