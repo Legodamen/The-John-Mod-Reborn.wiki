@@ -5,9 +5,10 @@ The John Mod Reborn is a horror mod inspired from the 2011 Minecraft Mod, The Jo
 
 ## Makin' the mod:
 
-This mod has been a development since the beginning of the year. Initially it was just gonna be a port to the newer versions of the game. However, I wanted to make our own spin on the mod, with updated textures and new items.
+This mod began development since the beginning of 2023. Initially it was just gonna be a port to the newer versions of the game. However, I wanted to make our own spin on the mod, with updated textures and new items.
 
-I loved the mod when I was little, well, I never played the original. I was 10 when I saw the SkyDoesMinecraft Video. And in 2020 I was able to play the remaster when I saw it got updated. At the beginning of the year, I was starting a 1.18 modded survival play through with my friends. And I was kind of sad that the John mod wasn't going to be a part of it. So I decided to take some time to develop a new version of the mod and honestly it came out very good. And very excited to see what the future holds for the John Mod.
+When I was 10, I watched the SkyDoesMinecraft video and absolutely loved it. I never managed to download the mod back then because I was too stupid to figure out the process for downloading mods on version 1.2, lol. However, in 2020, I was given the opportunity to play the remastered version when I learned it had been updated.
+At the beginning of the year, I wanted to do a 1.18 modded survival playthrough with my friends. And it sucked knowing that the John mod wouldn't be a part of it. Consequently, I decided to invest some time in developing a new version of the mod. To my satisfaction, it turned out exceptionally well, and very excited to see what the future holds for the John Mod.
 
 I had to completely recreate the models using Block Bench.
 ![image](https://github.com/Legodamen/The-John-Mod-Reborn/assets/69095414/06ca31fe-b756-4286-9608-b5d319451b10)
